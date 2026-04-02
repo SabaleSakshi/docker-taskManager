@@ -1,0 +1,265 @@
+.tm {
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tm__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.tm__title {
+  margin: 0;
+  font-size: 40px;
+  line-height: 1.1;
+  letter-spacing: -0.6px;
+  color: var(--text-h);
+}
+
+.tm__subtitle {
+  margin: 10px 0 0;
+  color: var(--text);
+}
+
+.tm__meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tm__pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--social-bg);
+  color: var(--text-h);
+  font-size: 14px;
+}
+
+.tm__card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 18px;
+  text-align: left;
+}
+
+.tm__form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tm__label {
+  font-size: 14px;
+  color: var(--text);
+}
+
+.tm__formRow {
+  display: flex;
+  gap: 10px;
+}
+
+.tm__input {
+  flex: 1 1 auto;
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-h);
+  padding: 0 12px;
+  font: inherit;
+}
+
+.tm__input::placeholder {
+  color: var(--text);
+}
+
+.tm__input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.tm__input--inline {
+  height: 36px;
+}
+
+.tm__toolbar {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tm__toolbarText {
+  font-size: 14px;
+  color: var(--text);
+}
+
+.tm__btn {
+  height: 42px;
+  padding: 0 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--social-bg);
+  color: var(--text-h);
+  cursor: pointer;
+  font: inherit;
+  transition:
+    box-shadow 0.2s,
+    border-color 0.2s,
+    background 0.2s;
+}
+
+.tm__btn:hover {
+  box-shadow: var(--shadow);
+}
+
+.tm__btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.tm__btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.tm__btn--small {
+  height: 34px;
+  padding: 0 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.tm__btn--primary {
+  border-color: var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--text-h);
+}
+
+.tm__btn--ghost {
+  background: transparent;
+}
+
+.tm__btn--danger {
+  background: transparent;
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+
+.tm__error {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--text-h);
+  font-size: 14px;
+}
+
+.tm__empty {
+  margin-top: 16px;
+  padding: 18px;
+  border-radius: 12px;
+  border: 1px dashed var(--border);
+  color: var(--text);
+}
+
+.tm__list {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tm__item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.tm__item--selected {
+  border-color: var(--accent-border);
+  background: var(--accent-bg);
+}
+
+.tm__itemLeft {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+}
+
+.tm__itemLeft input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-top: 8px;
+}
+
+.tm__itemBody {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.tm__itemTitle {
+  font-weight: 600;
+  color: var(--text-h);
+  word-break: break-word;
+}
+
+.tm__itemMeta {
+  font-size: 13px;
+  color: var(--text);
+}
+
+.tm__itemActions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.tm__footer {
+  color: var(--text);
+  font-size: 14px;
+  padding: 0 2px;
+}
+
+@media (max-width: 640px) {
+  .tm {
+    padding: 20px 14px;
+  }
+
+  .tm__title {
+    font-size: 30px;
+  }
+
+  .tm__formRow {
+    flex-direction: column;
+  }
+}

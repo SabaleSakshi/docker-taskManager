@@ -1,0 +1,7 @@
+node_modules
+.env
+dist
+build
+Dockerfile.dev
+npm-debug.log
+.git
