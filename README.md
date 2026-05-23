@@ -73,8 +73,4 @@ docker-compose up --build
 
 ---
 
-## 💡 Interview Explanation
 
-This project demonstrates containerization of a full-stack application using Docker. Each service runs in its own container, and Docker Compose is used to manage communication between services.
-
----
